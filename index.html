@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Danas</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>Movie Danas</h1>
+      <input type="text" id="searchInput" placeholder="Search Movies" />
+    </header>
+    <nav class="app-navbar">
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <!-- Slide Menu -->
+    <div class="side-menu" id="sideMenu">
+      <a
+        href="#"
+        onclick="
+          goHome();
+          closeMenu();
+          return false;
+        "
+        >Home</a
+      >
+      <a
+        href="#"
+        onclick="
+          openWatchlist();
+          closeMenu();
+          return false;
+        "
+        >Watchlist</a
+      >
+      <a
+        href="#"
+        onclick="
+          openContact();
+          closeMenu();
+          return false;
+        "
+        >Contact</a
+      >
+      <a
+        href="#"
+        onclick="
+          openFeedback();
+          closeMenu();
+          return false;
+        "
+        >Feedback</a
+      >
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal-overlay">
+      <div class="modal-box">
+        <h3>Contact Us</h3>
+
+        <p>Email: support@moviedanas.com</p>
+        <p>
+          Twitter:
+          <a href="https://twitter.com/Moviedanas" target="_blank">
+            @Moviedanas
+          </a>
+        </p>
+        <p>
+          Instagram:
+          <a href="https://instagram.com/Moviedanas" target="_blank"
+            >Movie_danas</a
+          >
+        </p>
+        <p>
+          Facebook:
+          <a href="https://facebook.com/Moviedanas" target="_blank"
+            >Moviedanas</a
+          >
+        </p>
+
+        <button onclick="closeContact()" class="close-btn">Close</button>
+      </div>
+    </div>
+<!-- 
+    Feedback Modal
+    <form action="https://formspree.io/f/mbdzaeaa" method="POST">
+      <div id="feedbackModal" class="modal-overlay">
+        <div class="modal-box">
+          <h3>Send Feedback</h3>
+          <input type="text" id="userName" placeholder="Your Name" />
+          <textarea id="userMessage" placeholder="Your Message"></textarea>
+          <! <p id="successMessage" class="success-msg"></p> -->
+          <!-- <button  type="submit" class="send-btn">Send</button>
+          <button type="button" onclick="closeFeedback()" class="close-btn">Close</button> -->
+        </div>
+      </div>
+    </form>
+    <!-- Open Modal Button -->
+
+
+<!-- Feedback Modal -->
+<div id="feedbackModal" class="modal-overlay">
+  <div class="modal-box">
+    <h3>Send Feedback</h3>
+    <form action="https://formspree.io/f/mbdzaeaa" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="send-btn">Send</button>
+      <button type="button" onclick="closeFeedback()" class="close-btn">Close</button>
+      <!-- <a href="#" onclick="closeFeedback()" class="close-btn">Close</a> -->
+    </form>
+  </div>
+</div>
+
+    <!-- Categories -->
+    <div class="categories">
+      <button onclick="filterByCategory('All')">All</button>
+      <button onclick="filterByCategory('Action')">Action</button>
+      <button onclick="filterByCategory('Romance')">Romance</button>
+      <button onclick="filterByCategory('Comedy')">Comedy</button>
+      <button onclick="filterByCategory('Drama')">Drama</button>
+    </div>
+    <!-- Movie Container -->
+    <div id="movieContainer" class="movie-cont"></div>
+    <button id="loadMoreBtn" onclick="loadMoreMovies()">Load More</button>
+    <!-- Movie Detail Modal -->
+    <div id="movieModal" class="modal">
+      <div class="modal-cont">
+        <button class="close-btn" onclick="closeModal()">x</button>
+        <img id="modalImage" src="" />
+        <h2 id="modalTitle"></h2>
+        <p id="modalGenre"></p>
+        <p id="modalYear"></p>
+        <p id="modalDescription"></p>
+        <button id="addToWatchlistBtn">Add to Watchlist</button>
+        <button id="downloadBtn">Download</button>
+        <!-- <button onclick="showWatchlist()">My Watchlist</button> -->
+        <button onclick="displayMovies(movies)">Home</button>
+      </div>
+    </div>
+
+    <footer class="app-footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <p>Save your favorite movies and discover new ones.</p>
+        </div>
+        <div class="social-links">
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-facebook"></i>
+          <small>Follow us on social media</small>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Movie Watchlist App</p>
+        </div>
+      </div>
+    </footer>
+    <script src="movie.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
