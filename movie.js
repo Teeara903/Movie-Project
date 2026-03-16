@@ -19,7 +19,7 @@ const movies = [
     description:
       "A New Jersey construction worker goes from regular guy to aspiring spy when his long-lost high school sweetheart recruits him for an espionage mission.",
     downloadUrl:
-      "https://www.lulacloud.com/d/EtWrKPsWy05-the-union-2024-awafim-tv-mkv",
+      "https://meetdownload.com/8925a91791144953b211dfa69a954220/the-union-2024-66362-mkv",
   },
   {
     id: 3,
@@ -40,8 +40,7 @@ const movies = [
     Image: "images/the account.webp",
     description:
       "As a math savant uncooks the books for a new client, the Treasury Department closes in on his activities and the body count starts to rise.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies1.co.za/wp-content/uploads/2025/05/The_Accountant_(2016).mkv",
+    downloadUrl: "https://www.naijaprey.tv/the-accountant-2016/",
   },
   {
     id: 5,
@@ -51,8 +50,7 @@ const movies = [
     Image: "images/accountant.webp",
     description:
       "When an old acquaintance is murdered, Wolff is compelled to solve the case. Realizing more extreme measures are necessary, Wolff recruits his estranged and highly lethal brother, Brax, to help.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies1.co.za/wp-content/uploads/2025/06/The_Accountant_2_(2025).mkv",
+    downloadUrl: "https://fzmovies.ng/the-accountant-2-2025-movie/",
   },
   {
     id: 6,
@@ -73,8 +71,7 @@ const movies = [
     Image: "images/gangs.jpg",
     description:
       "Obalola, Gift, and Ify are three friends born and raised in Ìsàlẹ̀ Èkó, a community dominated by political, criminal, and gang violence, theft, and struggle of power.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/yAlRrvvCo08-gangs-of-lagos-2023-awafim-tv-mkv",
+    downloadUrl: "https://fzmovies.ng/gangs-of-lagos-2023-movie-download/",
   },
   {
     id: 8,
@@ -127,7 +124,7 @@ const movies = [
     description:
       "The 'Beast Cop' Ma Seok-do heads to a foreign country to extradite a suspect, but soon after his arrival, he discovers additional murder cases ",
     downloadUrl:
-      "https://www.lulacloud.com/d/BEmEeihIW06-the-roundup-2022-awafim-tv-mkv",
+      "https://www.naijaprey.tv/the-roundup-korean-movie-2022-action/",
   },
   {
     id: 13,
@@ -158,8 +155,7 @@ const movies = [
     Image: "images/idea.webp",
     description:
       "40-year-old single mom Solène begins an unexpected romance with 24-year-old Hayes Campbell, the lead singer of August Moon, the hottest boy band on the planet.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/kWSJFtSpB07-the-idea-of-you-2024-awafim-tv-mkv",
+    downloadUrl: "https://www.naijaprey.tv/the-idea-of-you-2024/",
   },
   {
     id: 16,
@@ -180,8 +176,7 @@ const movies = [
     Image: "images/wrecking crew.webp",
     description:
       "Estranged half-brothers Jonny and James reunite after their father’s mysterious death. As they search for the truth, buried secrets reveal a conspiracy threatening to tear their family apart.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/The.Wrecking.Crew_.2026",
+    downloadUrl: "https://www.naijaprey.tv/?s=the+wrecking+crew",
   },
   {
     id: 18,
@@ -191,8 +186,7 @@ const movies = [
     Image: "images/damsel.webp",
     description:
       "A young woman’s marriage to a charming prince turns into a fierce fight for survival when she’s offered up as a sacrifice to a fire-breathing dragon.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Damsel.2024",
+    downloadUrl: "https://www.naijaprey.tv/damsel-2024/",
   },
   {
     id: 19,
@@ -243,8 +237,7 @@ const movies = [
     Image: "images/last showgirl.webp",
     description:
       "When the glittering Las Vegas revue she has headlined for decades announces it will soon close, a glamorous showgirl must reconcile with the decisions she’s made and the community she has built as she plans her next act.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/YDjARJNNv21-the-last-showgirl-2024-awafim-tv-mkv",
+    downloadUrl: "https://www.naijaprey.tv/the-last-showgirl-2024/",
   },
   {
     id: 24,
@@ -264,8 +257,7 @@ const movies = [
     Image: "images/lagos love story.webp",
     description:
       "When she’s hired to plan a huge festival in Lagos, Promise unexpectedly finds herself falling for the brash Afrobeats star at the center of it all.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/jExQxdjBj09-a-lagos-love-story-2025-awafim-tv-mkv",
+    downloadUrl: "https://www.naijaprey.tv/a-lagos-love-story-2025/",
   },
   {
     id: 26,
@@ -296,8 +288,7 @@ const movies = [
     Image: "images/after 30.webp",
     description:
       "Four Nigerian women over 30 navigate love, friendship, and societal pressure to settle down. Balancing careers, growth, and evolving relationships, they challenge norms in a world that often defines women by status. ",
-    downloadUrl:
-      "https://www.fzmovies.media/2025/05/after-30-movie-download.html",
+    downloadUrl: "https://www.naijaprey.tv/after-30-2025/",
   },
   {
     id: 29,
@@ -308,7 +299,7 @@ const movies = [
     description:
       "When an international terrorist cult threatens global political stability and kidnaps a fellow agent, Ace Sniper Brandon Beckett and the newly-formed Global Response & Intelligence Team – or G.R.I.T. – led by Colonel Stone must travel across the world",
     downloadUrl:
-      "https://www.lulacloud.com/d/QZlIKFfvH87-sniper-g-r-i-t-2023-awafim-tv-mkv",
+      "https://www.net9ja.com.ng/sniper-g-r-i-t-global-response-intelligence-team-2023/",
   },
   {
     id: 30,
@@ -339,8 +330,7 @@ const movies = [
     Image: "images/love stuck.webp",
     description:
       "When Toy, the prankster, gets trapped in a time loop, he repeats New Year’s Eve over and over again. ",
-    downloadUrl:
-      "https://www.lulacloud.com/d/HFMryRWtS99-love-stuck-2024-awafim-tv-mkv",
+    downloadUrl: "https://www.naijaprey.tv/love-stuck-2024/",
   },
   {
     id: 33,
@@ -350,8 +340,7 @@ const movies = [
     Image: "images/greatest hit.webp",
     description:
       "Harriet finds art imitating life when she discovers certain songs can transport her back in time – literally.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/xdhSdAxkA30-the-greatest-hits-2024-awafim-tv-mkv",
+    downloadUrl: "https://www.naijaprey.tv/the-greatest-hits-2024/",
   },
   {
     id: 34,
@@ -372,7 +361,7 @@ const movies = [
     description:
       "Blue Story is a tragic tale of a friendship between Timmy and Marco, two young boys from opposing postcodes. ",
     downloadUrl:
-      "https://www.lulacloud.com/d/UrdSIKhuc82-blue-story-2019-awafim-tv-mp4",
+      "https://www.naijaprey.tv/blue-story-2019-hollywood-movie-crime/",
   },
   {
     id: 36,
@@ -383,7 +372,7 @@ const movies = [
     description:
       "An Ornithologist and a Journalist partner up to save an endangered bird species in the jungle of Santa Lucia. They immediately fall in love with the nature, and in the process, they’ll also fall in love with each other.",
     downloadUrl:
-      "https://www.lulacloud.com/d/hNwWmqpdF63-from-paradise-with-love-2024-awafim-tv-mkv",
+      "https://www.lookmovie2.to/movies/view/15202016-finding-love-in-saint-lucia-2024",
   },
   {
     id: 37,
@@ -393,8 +382,7 @@ const movies = [
     Image: "images/irish wish.webp",
     description:
       "Maddie’s dream guy is days away from marrying her best friend when a wish for true love made on an ancient stone in Ireland magically alters her fate.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/svmfSxjiV77-irish-wish-2024-awafim-tv-mkv",
+    downloadUrl: "https://fztvseries.ng/irish-wish-2024/",
   },
   {
     id: 38,
@@ -404,8 +392,7 @@ const movies = [
     Image: "images/freedom.webp",
     description:
       "Inspired by the true events of one of France’s most notorious non-violent robbers, Bruno Sulak, in the 1980s.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/LDRYkCXwP70-freedom-2024-awafim-tv-mkv",
+    downloadUrl: "https://www.naijaprey.tv/freedom-2024/",
   },
   {
     id: 39,
@@ -415,8 +402,7 @@ const movies = [
     Image: "images/his hers.webp",
     description:
       "Lawyers Mark and Dana are the perfect married couple until they find themselves on opposite sides of a highly public divorce case involving a warring reality show couple.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/GlmstLnVE51-his-hers-2024-awafim-tv-mkv",
+    downloadUrl: "https://fztvseries.ng/his-and-hers-2024/",
   },
   {
     id: 40,
@@ -426,8 +412,7 @@ const movies = [
     Image: "images/falling like snowflakes.jpg",
     description:
       "A photographer determined to complete her exhibit by capturing a rare photo of a 12-sided snowflake, enlists the help of a childhood friend and they go on a mission they’ll never forget.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/BZrsCvRJN65-falling-like-snowflakes-2024-awafim-tv-mkv",
+    downloadUrl: "https://fztvseries.ng/falling-like-snowflakes-2024/",
   },
   {
     id: 41,
@@ -437,8 +422,7 @@ const movies = [
     Image: "images/falling together.jpg",
     description:
       "Natalie tries to bring feuding neighbour’s together in her new condo building. Her unexpected ally is the building’s super who prefers to avoid getting involved.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/UVfibCiQh47-falling-together-2024-awafim-tv-mkv",
+    downloadUrl: "https://www.naijaprey.tv/falling-together-2024/",
   },
 
   {
@@ -449,8 +433,7 @@ const movies = [
     Image: "images/snowy christmas.jpg",
     description:
       "In order to save her local TV station, a weatherwoman goes big with her daily on-air holiday challenges, hoping to boost viewership. ",
-    downloadUrl:
-      "https://www.lulacloud.com/d/MaEUoEJmy17-snowy-with-a-chance-of-christmas-2024-awafim-tv-mkv",
+    downloadUrl: "https://fztvseries.ng/snowy-with-a-chance-of-christmas-2024/",
   },
   {
     id: 43,
@@ -461,7 +444,7 @@ const movies = [
     description:
       "Pastry chef Amanda and entrepreneur Simon team up to recreate a famous fudge recipe for the Big Holiday Pastry Show. As they race against time, holiday love begins to bloom between the unlikely pair.",
     downloadUrl:
-      "https://www.lulacloud.com/d/lhooKhNnO84-christmas-love-and-fudge-2024-awafim-tv-mkv",
+      "https://www.9jarocks.net/videodownload/christmas-love-and-fudge-2024-id309710.html",
   },
   {
     id: 44,
@@ -471,8 +454,7 @@ const movies = [
     Image: "images/candid about.jpg",
     description:
       "Laura, a gallery assistant and wannabe fine art photographer, is finally promised a spot in a Newcomer’s Showcase – but only if she can get a reclusive artist, Shane, to premiere his newest photographs at the gallery.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/LCJpmAOOR77-candid-about-love-2023-awafim-tv-mkv",
+    downloadUrl: "https://www.net9ja.com.ng/candid-about-love-2023/",
   },
   {
     id: 45,
@@ -482,8 +464,7 @@ const movies = [
     Image: "images/met in tokyo.jpg",
     description:
       "Azon, a feisty and bubbly woman known for the generosity of her heart, meets Joey, a divorcee who still harbors the scars of his ex-wife’s infidelity.",
-    downloadUrl:
-      "https://www.lulacloud.com/d/ZDczNzGsM16-when-i-met-you-in-tokyo-2023-awafim-tv-mkv",
+    downloadUrl: "https://www.netflix.com/mm/title/81776520",
   },
   {
     id: 46,
@@ -504,8 +485,7 @@ const movies = [
     Image: "images/three date.jpg",
     description:
       "Kathy Rae is a hard-working presenter whose drive and talent has made her a popular radio host. John Reed is a carefree tech entrepreneur who’s more interested in hosting parties. ",
-    downloadUrl:
-      "https://www.lulacloud.com/d/JZwYzeFpZ65-three-dates-to-forever-2023-awafim-tv-mkv",
+    downloadUrl: "https://www.net9ja.com.ng/three-dates-to-forever-2023/",
   },
   {
     id: 48,
@@ -515,8 +495,7 @@ const movies = [
     Image: "images/wish you were.jpg",
     description:
       "Charlotte finds herself in a rut, searching for a spark that seems just out of reach.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzcloud.site/wp-content/uploads/netnaijamoviesdownload-file/2025/02/Wish_You_Were_Here_(2025)_(Fzmovie.co.za).mkv",
+    downloadUrl: "https://www.net9ja.com.ng/wish-you-were-here-2025/",
   },
   {
     id: 49,
@@ -526,8 +505,7 @@ const movies = [
     Image: "images/honeymoon.webp",
     description:
       "When his fiancée dumps him at the altar for her ex, a young man is left with no alternative but to go on his romantic honeymoon with his mother.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://www.lulacloud.com/d/tIhbCtCgY48-honeymoon-crasher-2025-awafim-tv-mkv",
+    downloadUrl: "https://www.naijaprey.tv/honeymoon-crasher-2025/",
   },
   {
     id: 50,
@@ -537,8 +515,7 @@ const movies = [
     Image: "images/unexpected.webp",
     description:
       "A chance encounter on Valentine’s Day brings Hannah and Finn together as they race through New York City to return a lost engagement ring and save one couple’s special day.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzcloud.site/wp-content/uploads/netnaijamoviesdownload-file/2025/02/An_Unexpected_Valentine_(2025).mkv",
+    downloadUrl: "https://www.naijaprey.tv/an-unexpected-valentine-2025/",
   },
   {
     id: 51,
@@ -549,7 +526,7 @@ const movies = [
     description:
       "When Noah’s mother, Ella, falls in love with the very wealthy William, the two move from America to London to live with William and his son Nick.",
     downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://www.lulacloud.com/d/pDUjqGnht87-my-fault-london-2025-awafim-tv-mkv",
+      "https://oc.mymovies.dk/Movie/0d7bea63-2501-4470-b193-862a9eec3bc4",
   },
   {
     id: 52,
@@ -559,8 +536,7 @@ const movies = [
     Image: "images/oxford.webp",
     description:
       "An ambitious American fulfilling her dream of studying at Oxford falls for a charming Brit hiding a secret that may upend her perfectly planned life.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies1.co.za/wp-content/uploads/2025/08/My.Oxford.Year.2025.mkv",
+    downloadUrl: "https://www.naijaprey.tv/my-oxford-year-2025/",
   },
   {
     id: 53,
@@ -570,8 +546,7 @@ const movies = [
     Image: "images/sketch.jpg",
     description:
       "When a young girl’s sketchbook falls into a strange pond, her drawings come to life—chaotic, real, and on the loose.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://downloadwella.com/tuz7ev0j3wss/Sketch.(NKIRI.COM).2024.WEBRip.DOWNLOADED.FROM.NKIRI.COM.mkv.html",
+    downloadUrl: "https://www.naijaprey.tv/sketch-2025/",
   },
   {
     id: 54,
@@ -581,8 +556,7 @@ const movies = [
     Image: "images/wickkkked.jpg",
     description:
       "In the land of Oz, ostracized and misunderstood green-skinned Elphaba is forced to share a room with the popular aristocrat Glinda at Shiz University.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Wicked.2024",
+    downloadUrl: "https://www.naijaprey.tv/wicked-2024/",
   },
   {
     id: 55,
@@ -592,8 +566,7 @@ const movies = [
     Image: "images/wicked.webp",
     description:
       "As an angry mob rises against the Wicked Witch, Glinda and Elphaba will need to come together one final time.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Wicked.For.Good.2025",
+    downloadUrl: "https://www.naijaprey.tv/wicked-for-good-2025/",
   },
   {
     id: 56,
@@ -603,8 +576,7 @@ const movies = [
     Image: "images/now you see3.webp",
     description:
       "The original Four Horsemen reunite with a new generation of illusionists to take on powerful diamond heiress Veronika Vanderberg, who leads a criminal empire built on money laundering and trafficking.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Now.You.See.Me.Now.You.Dont.2025",
+    downloadUrl: "https://www.naijaprey.tv/now-you-see-me-now-you-dont-2025/",
   },
   {
     id: 57,
@@ -614,8 +586,7 @@ const movies = [
     Image: "images/now youuu1.webp",
     description:
       "One year after outwitting the FBI and winning the public’s adulation with their mind-bending spectacles, the Four Horsemen resurface only to find themselves face to face with a new enemy .",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Now.You.See.Me.2.2016",
+    downloadUrl: "https://www.naijaprey.tv/now-you-see-me-2-2016-crime/",
   },
 
   {
@@ -626,8 +597,7 @@ const movies = [
     Image: "images/now.webp",
     description:
       "An FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances and reward their audiences with the money.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Now.You.See.Me.2013",
+    downloadUrl: "https://www.naijaprey.tv/now-you-see-me-2013-crime/",
   },
   {
     id: 59,
@@ -637,8 +607,7 @@ const movies = [
     Image: "images/under fire.webp",
     description:
       "Story unfolds in the scorching heat of the Mexico border, where rival drug dealers Griff and Abbott arrive at a remote drop point for a routine drug deal. But when the exchange goes down, both reveal undercover badges — Griff is FBI, Abbott is DEA — and neither knew they were working the same case.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=fzcloud.site/download/Under.Fire.2025",
+    downloadUrl: "https://www.naijaprey.tv/under-fire-2025/",
   },
   {
     id: 60,
@@ -648,8 +617,7 @@ const movies = [
     Image: "images/not without.webp",
     description:
       "A group of friends’ fishing boat capsizes off the coast of Mexico and they’re left alone stranded at sea and struggling for survival.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Not.Without.Hope.2025",
+    downloadUrl: "https://www.naijaprey.tv/not-without-hope-2025/",
   },
   {
     id: 61,
@@ -659,8 +627,7 @@ const movies = [
     Image: "images/oscar shaw.webp",
     description:
       "After retiring from the police force, a relentless detective haunted by the tragic loss of his closest friend sets out on a perilous quest for vengeance.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Scar.Shaw.2025",
+    downloadUrl: "https://www.naijaprey.tv/oscar-shaw-2026/",
   },
   {
     id: 62,
@@ -670,8 +637,7 @@ const movies = [
     Image: "images/winning ticket.webp",
     description:
       "A happy family lives a simple life when their youngest daughter prays for them to win the lotto. Their lives change drastically when they do.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/The.Winning.Ticket.2024",
+    downloadUrl: "https://fztvseries.ng/the-winning-ticket-2024-sa-movie/",
   },
   {
     id: 63,
@@ -681,8 +647,7 @@ const movies = [
     Image: "images/the rip.webp",
     description:
       "Trust frays when a team of Miami cops discovers millions in cash inside a run-down stash house, calling everyone — and everything — into question.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/The.Rip.2026",
+    downloadUrl: "https://fztvseries.ng/the-rip-2026/",
   },
   {
     id: 64,
@@ -693,7 +658,7 @@ const movies = [
     description:
       "Poppy’s a free spirit. Alex loves a plan. After years of summer vacations, these polar-opposite pals wonder if they could be a perfect romantic match.",
     downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/People.We.Meet.On.Vacation.2026",
+      "https://www.9jarocks.net/videodownload/people-we-meet-on-vacation-2026-id368660.html",
   },
   {
     id: 65,
@@ -703,8 +668,7 @@ const movies = [
     Image: "images/tank.webp",
     description:
       "A German Tiger tank crew is sent on a dangerous mission to rescue the missing officer Paul von Hardenburg from a top-secret bunker behind enemy lines.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/The.Tank.2025",
+    downloadUrl: "https://www.naijaprey.tv/the-tiger-2025/",
   },
   {
     id: 66,
@@ -714,8 +678,7 @@ const movies = [
     Image: "images/unseen enemy.webp",
     description:
       "An isolated private investigator is convinced by a friend to come out of hiding to help find her missing sister, putting him back in reach by those who want his family dead.",
-    downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Unseen.Enemy.2025",
+    downloadUrl: "https://www.naijaprey.tv/unseen-enemy-2025/",
   },
   {
     id: 67,
@@ -726,7 +689,7 @@ const movies = [
     description:
       "A fallen WWI American soldier strikes a divine bargain to reunite with his bride in England. As he resumes life unaware he’s a ghost, love and loss blur.",
     downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Can.You.Hear.Me.2025",
+      "https://www.9jarocks.net/videodownload/can-you-hear-me-2024-id366853.html",
   },
   {
     id: 68,
@@ -737,7 +700,7 @@ const movies = [
     description:
       "After a devastating heartbreak, an aspiring musician escapes to Australia. She agrees to a no-strings romance with a billionaire winemaker.",
     downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Beauty.From.Pain.2025",
+      "https://www.9jarocks.net/videodownload/beauty-from-pain-2025-id366815.html",
   },
   {
     id: 69,
@@ -748,7 +711,7 @@ const movies = [
     description:
       "Ambitious young actress Holly Sloan agrees to help her boyfriend Richard Metzger scam Hollywood legend Mariah McKay, but the two women strike up an unlikely friendship instead.",
     downloadUrl:
-      "https://fzmovies.web.za/wp-content/themes/kadence/download-handler.php?file=2026%2F01%2FThe.Long.Game.2025.mkv&exp=1769432938&token=f4d6b252f4b0d01fdd6089c997afb81aff3b533811c1a71dedd3884503073da0&slug=The.Long.Game.2025",
+      "https://9jarocks.net/videodownload/the-long-game-2024-id367296.html",
   },
   {
     id: 70,
@@ -759,6 +722,6 @@ const movies = [
     description:
       "Fired from a strip club, a vengeful dancer masterminds a high-stakes heist with fellow strippers to take down the corrupt boss and the men who underestimate them.",
     downloadUrl:
-      "https://fzmovie.co.za/generate-link-page?link=https://fzmovies.web.za/download/Risque.2025",
+      "https://www.9jarocks.net/videodownload/risque-2025-id367195.html",
   },
 ];
